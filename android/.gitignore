@@ -1,0 +1,15 @@
+gradle-wrapper.jar
+/.gradle
+/captures/
+/gradlew
+/gradlew.bat
+/local.properties
+GeneratedPluginRegistrant.java
+
+# Remember to never ignore:
+# * AndroidManifest.xml
+# * build.gradle
+# * gradle.properties
+# But do ignore:
+# * local.properties (contains local SDK paths)
+# * keystore files (*.jks, *.keystore, key.properties)

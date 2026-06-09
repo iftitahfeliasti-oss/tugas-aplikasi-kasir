@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "535323340989",
+    "project_id": "kasir-41709",
+    "storage_bucket": "kasir-41709.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:535323340989:android:7d299c3e7d06ef778f07d4",
+        "android_client_info": {
+          "package_name": "com.android.application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0tlcgL__i7qb_yePopp-_OuxI4XQCuKo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:535323340989:android:b683a5dae85723578f07d4",
+        "android_client_info": {
+          "package_name": "com.example.flutter_pos_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0tlcgL__i7qb_yePopp-_OuxI4XQCuKo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

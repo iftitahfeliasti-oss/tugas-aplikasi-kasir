@@ -1,0 +1,55 @@
+name: flutter_pos_app
+description: Modern POS mobile application with Flutter and Firebase
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase - latest compatible versions
+  firebase_core: ^3.15.2
+  firebase_auth: ^5.5.4
+  cloud_firestore: ^5.6.12
+  firebase_storage: ^12.4.5
+
+  # State Management
+  flutter_riverpod: ^2.6.1
+
+  # Navigation
+  go_router: ^14.8.1
+
+  # UI
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+
+  # Image Picking
+  image_picker: ^1.1.2
+
+  # PDF Generation
+  pdf: ^3.11.1
+  printing: ^5.13.2
+  path_provider: ^2.1.5
+
+  # Charts
+  fl_chart: ^0.66.2
+
+  # Utilities
+  intl: ^0.19.0
+  uuid: ^4.5.1
+  shared_preferences: ^2.3.5
+  cached_network_image: ^3.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
